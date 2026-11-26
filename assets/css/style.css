@@ -1,32 +1,3 @@
-/* ==========================================================================
-   ALEX RIVERA — PORTFOLIO
-   Plain HTML + CSS only. No JavaScript, no frameworks, no build step.
-   --------------------------------------------------------------------------
-   CONTENTS
-   01. Design tokens
-   02. Reset & base
-   03. Layout primitives
-   04. Masthead & navigation
-   05. Buttons & links
-   06. Hero
-   07. Portrait  <-- PHOTO REPLACEMENT ZONE
-   08. Cards & highlights
-   09. Pull quote
-   10. Page header
-   11. About page
-   12. Skills & projects
-   13. Contact
-   14. Footer
-   15. Motion
-   16. Responsive
-   ========================================================================== */
-
-
-/* ==========================================================================
-   01. DESIGN TOKENS
-   Change these values to re-skin the whole site.
-   ========================================================================== */
-
 :root {
   /* Surfaces */
   --paper: #fafafa;
@@ -56,9 +27,11 @@
   --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.1);
 
   /* Type */
-  --serif: "Playfair Display", "Iowan Old Style", "Palatino Linotype", Palatino,
+  --serif:
+    "Playfair Display", "Iowan Old Style", "Palatino Linotype", Palatino,
     Georgia, "Times New Roman", serif;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+  --sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
     Arial, sans-serif;
 
   /* Rhythm */
@@ -67,11 +40,6 @@
   --section-y: clamp(64px, 9vw, 128px);
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-
-
-/* ==========================================================================
-   02. RESET & BASE
-   ========================================================================== */
 
 *,
 *::before,
@@ -165,12 +133,6 @@ a {
 .skip-link:focus {
   top: 16px;
 }
-
-
-/* ==========================================================================
-   03. LAYOUT PRIMITIVES
-   ========================================================================== */
-
 .container {
   width: 100%;
   max-width: var(--maxw);
@@ -190,7 +152,6 @@ a {
   border-top: 1px solid var(--border);
 }
 
-/* Small uppercase label with a leading accent rule */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -216,7 +177,6 @@ a {
   display: none;
 }
 
-/* Section heading block */
 .section-head {
   display: flex;
   flex-wrap: wrap;
@@ -272,7 +232,6 @@ a {
 .mt-48 {
   margin-top: 48px;
 }
-
 
 /* ==========================================================================
    04. MASTHEAD & NAVIGATION
@@ -419,7 +378,9 @@ a {
   height: 1.5px;
   width: 100%;
   background-color: var(--ink);
-  transition: transform 0.3s var(--ease), opacity 0.2s var(--ease);
+  transition:
+    transform 0.3s var(--ease),
+    opacity 0.2s var(--ease);
 }
 
 .nav-toggle:checked ~ .nav-burger span:nth-child(1) {
@@ -438,7 +399,6 @@ a {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
-
 
 /* ==========================================================================
    05. BUTTONS & LINKS
@@ -459,8 +419,11 @@ a {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: transform 0.3s var(--ease), background-color 0.3s var(--ease),
-    color 0.3s var(--ease), border-color 0.3s var(--ease),
+  transition:
+    transform 0.3s var(--ease),
+    background-color 0.3s var(--ease),
+    color 0.3s var(--ease),
+    border-color 0.3s var(--ease),
     box-shadow 0.3s var(--ease);
 }
 
@@ -535,7 +498,6 @@ a {
   flex-wrap: wrap;
   gap: 14px;
 }
-
 
 /* ==========================================================================
    06. HERO
@@ -641,7 +603,6 @@ a {
   color: var(--ink);
 }
 
-
 /* ==========================================================================
    07. PORTRAIT — PHOTO REPLACEMENT ZONE
    --------------------------------------------------------------------------
@@ -707,7 +668,6 @@ a {
   flex: none;
 }
 
-
 /* ==========================================================================
    08. CARDS & HIGHLIGHTS
    ========================================================================== */
@@ -726,7 +686,9 @@ a {
   background-color: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease),
     border-color 0.35s var(--ease);
 }
 
@@ -794,7 +756,6 @@ a.chip:hover {
   background-color: var(--accent-soft);
 }
 
-
 /* ==========================================================================
    09. PULL QUOTE
    ========================================================================== */
@@ -844,7 +805,6 @@ a.chip:hover {
   color: var(--ink-faint);
 }
 
-
 /* ==========================================================================
    10. PAGE HEADER (inner pages)
    ========================================================================== */
@@ -873,7 +833,6 @@ a.chip:hover {
   line-height: 1.8;
   color: var(--ink-soft);
 }
-
 
 /* ==========================================================================
    11. ABOUT PAGE
@@ -1021,7 +980,9 @@ a.chip:hover {
   background-color: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease),
     border-color 0.35s var(--ease);
 }
 
@@ -1093,7 +1054,6 @@ a.chip:hover {
   line-height: 1.75;
   color: var(--ink-soft);
 }
-
 
 /* ==========================================================================
    12. SKILLS & PROJECTS
@@ -1167,7 +1127,9 @@ a.chip:hover {
   background-color: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease),
     border-color 0.35s var(--ease);
 }
 
@@ -1254,7 +1216,6 @@ a.chip:hover {
 .project--wide .project__body {
   justify-content: center;
 }
-
 
 /* ==========================================================================
    13. CONTACT
@@ -1364,7 +1325,9 @@ a.contact__value:hover {
   background-color: var(--paper);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
-  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease),
+  transition:
+    border-color 0.25s var(--ease),
+    box-shadow 0.25s var(--ease),
     background-color 0.25s var(--ease);
 }
 
@@ -1419,7 +1382,6 @@ a.contact__value:hover {
   line-height: 1.75;
   color: var(--ink-soft);
 }
-
 
 /* ==========================================================================
    14. FOOTER
@@ -1496,7 +1458,6 @@ a.contact__value:hover {
 .footer__bottom p {
   margin: 0;
 }
-
 
 /* ==========================================================================
    15. MOTION
@@ -1575,7 +1536,6 @@ a.contact__value:hover {
     transition-duration: 0.001ms !important;
   }
 }
-
 
 /* ==========================================================================
    16. RESPONSIVE
