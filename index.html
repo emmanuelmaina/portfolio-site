@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emmanuel Irungu Maina — Aspiring Software Engineer</title>
+  <meta name="description"
+    content="Portfolio of Emmanuel Irungu Maina, an aspiring software engineer working with HTML, CSS, C and Django. Lively, curious, and always up for a conversation." />
+  <meta name="theme-color" content="#fafafa" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ==================== MASTHEAD ==================== -->
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="brand" href="index.html">
+        Emmanuel Irungu Maina<span class="brand__dot" aria-hidden="true"></span>
+      </a>
+
+      <!-- CSS-only mobile menu: no JavaScript required -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="projects.html">Work</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <span class="status">
+        <span class="status__dot" aria-hidden="true"></span>
+        Open to work
+      </span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <p class="eyebrow rise" style="--i: 0">Aspiring Software Engineer</p>
+
+            <h1 class="hero__title rise" style="--i: 1">
+              I build for the web,<br />
+              and I <em>play to win</em>.
+            </h1>
+
+            <p class="hero__deck rise" style="--i: 2">
+              Hi, I'm Alex. I fell for programming through HTML and CSS, stayed for C and
+              Django, and I unwind in Call of Duty: Mobile and eFootball. I like clean
+              markup, honest design, and the kind of conversation that starts with
+              &ldquo;so what are you building?&rdquo;
+            </p>
+
+            <div class="actions hero__actions rise" style="--i: 3">
+              <a class="btn btn--primary" href="projects.html">
+                See my work <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a class="btn btn--ghost" href="contact.html">Let's talk</a>
+            </div>
+
+            <dl class="hero__meta rise" style="--i: 4">
+              <div>
+                <dt>Based in</dt>
+                <dd>Nairobi, Kenya</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Front-end &amp; Django</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>Open to opportunities</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- ============================================================
+                 ▼▼▼  REPLACE YOUR PHOTO HERE  ▼▼▼
+
+                 1. Save your photo as:  public/assets/img/portrait.jpg
+                    (or use any filename — just update the src below).
+                 2. Best result: a vertical portrait, roughly 4:5,
+                    at least 800 x 1000 px, well lit, simple background.
+                 3. Update the alt text so it describes you.
+                 4. Update the caption underneath if you like.
+
+                 Nothing else needs to change — the frame, the hover zoom
+                 and the offset accent border are all handled in the CSS
+                 (see section 07 of style.css).
+                 ============================================================ -->
+          <figure class="portrait rise" style="--i: 2">
+            <div class="portrait__frame">
+              <img src="assets/img/Manu.jpeg" alt="Portrait of Emmanuel Irungu Maina, aspiring software engineer"
+                width="800" height="1000" loading="eager" />
+            </div>
+            <figcaption class="portrait__caption">
+              Emmanuel Irungu Maina &mdash; Nairobi, 2026
+            </figcaption>
+          </figure>
+          <!-- ============ END OF PHOTO REPLACEMENT ZONE ============ -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CURRENTLY ==================== -->
+    <section class="currently" aria-label="What I am doing right now">
+      <div class="container">
+        <div class="currently__inner">
+          <div class="currently__item">
+            <span class="currently__label">Building</span>
+            <span class="currently__value">A Django reading list</span>
+          </div>
+          <div class="currently__item">
+            <span class="currently__label">Playing</span>
+            <span class="currently__value">Call of Duty: Mobile</span>
+          </div>
+          <div class="currently__item">
+            <span class="currently__label">Learning</span>
+            <span class="currently__value">Data structures in C</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HIGHLIGHTS ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Start here</p>
+            <h2 class="section-head__title">Three things worth knowing about me.</h2>
+          </div>
+          <p class="section-head__note">
+            A quick tour of the toolkit, the work, and what I get up to when the laptop
+            closes.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card reveal">
+            <span class="card__index">01</span>
+            <h3 class="card__title">The toolkit</h3>
+            <p class="card__text">
+              HTML and CSS are home. C taught me how memory actually works. Django showed
+              me how to turn an idea into something people can log into and use.
+            </p>
+            <div class="card__foot">
+              <a class="link-arrow" href="projects.html">
+                Skills &amp; projects <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__index">02</span>
+            <h3 class="card__title">The work</h3>
+            <p class="card__text">
+              Small, finished things beat big, abandoned ones. Every project here started
+              as a question I could not answer yet.
+            </p>
+            <div class="card__foot">
+              <a class="link-arrow" href="projects.html">
+                Browse projects <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__index">03</span>
+            <h3 class="card__title">Off the clock</h3>
+            <p class="card__text">
+              Call of Duty: Mobile for the reflexes, eFootball for the tactics, and long
+              conversations with anyone who will have them.
+            </p>
+            <div class="card__foot">
+              <a class="link-arrow" href="about.html">
+                More about me <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== QUOTE ==================== -->
+    <section class="quote">
+      <div class="container">
+        <div class="quote__inner reveal">
+          <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+          <blockquote class="quote__text">
+            Good software is a conversation. You listen first, then you write the code
+            that answers.
+          </blockquote>
+          <cite class="quote__cite">Emmanuel Irungu Maina</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--flush reveal">
+          <div>
+            <p class="eyebrow">Next</p>
+            <h2 class="section-head__title">
+              Let's build something &mdash; or just talk shop.
+            </h2>
+            <p class="lede lede--tight">
+              I'm looking for a first role, an internship, or a side project with people
+              who care about the details. Either way, I answer every message.
+            </p>
+          </div>
+          <div class="actions">
+            <a class="btn btn--accent" href="contact.html">
+              Get in touch <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand-col">
+          <a class="footer__brand" href="index.html">
+            Emmanuel Irungu Maina<span class="brand__dot" aria-hidden="true"></span>
+          </a>
+          <p class="footer__tagline">
+            Aspiring software engineer, lifelong learner, and someone who genuinely likes
+            meeting new people. Say hello &mdash; I always reply.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Navigate</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Home</a></li>
+            <li><a class="footer__link" href="about.html">About</a></li>
+            <li><a class="footer__link" href="projects.html">Skills &amp; Projects</a></li>
+            <li><a class="footer__link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Elsewhere</h2>
+          <ul class="footer__list">
+            <li>
+              <a class="footer__link" href="mailto:hello@alexrivera.dev">
+                hello@alexrivera.dev
+              </a>
+            </li>
+            <li>
+              <a class="footer__link" href="https://github.com/" target="_blank" rel="noopener">
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a class="footer__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Emmanuel Irungu Maina. All rights reserved.</p>
+        <p>Hand-built with plain HTML &amp; CSS.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
